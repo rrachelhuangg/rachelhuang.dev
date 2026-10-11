@@ -10,9 +10,9 @@ def home():
 # def books():
 #     return render_template('books.html', active_tab='books')
 
-# @app.route('/portfolio')
-# def portfolio():
-#     return render_template('portfolio.html', active_tab='portfolio')
+@app.route('/projects')
+def projects():
+    return render_template('projects.html', active_tab='projects')
 
 if __name__ == '__main__':
     app.run(debug=True)

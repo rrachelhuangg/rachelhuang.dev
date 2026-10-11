@@ -11,25 +11,22 @@
 <body>
 
 <div id="header">
-    <div id="pfp-container">
+    <!-- <div id="pfp-container">
         <img src="{{url_for('static', filename='pfp.png')}}" id="pfp">
-    </div>
+    </div> -->
     <div id="text-content">
         <div id="title">
-            Rachel Huang
+            <a href="{{url_for('home')}}">Rachel Huang</a>
         </div>
         <div id="description">
-            20 🇺🇸🇹🇼 • CS + Applied Math
-        </div>
-        <div id="description">
-            Incoming Software Engineer @ Black Cape, Inc.
+            Software Engineer @ Black Cape, Inc.
         </div>
     </div>
 </div>
 <div id="main-content">
     <div id="links">
         <a href="{{url_for('home')}}" class="{%if active_tab=='home'%}active{%endif%}">About</a>
-        <a href="{{url_for('portfolio')}}" class="{%if active_tab=='portfolio'%}active{%endif%}">Portfolio</a>
+        <a href="{{url_for('projects')}}" class="{%if active_tab=='projects'%}active{%endif%}">Projects</a>
         <a href="{{url_for('books')}}" class="{%if active_tab=='books'%}active{%endif%}">Reading List</a>
     </div>
 </div>

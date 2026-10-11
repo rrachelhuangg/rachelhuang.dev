@@ -16,7 +16,7 @@
     </div> -->
     <div id="text-content">
         <div id="title">
-            Rachel Huang
+            <a href="{{url_for('home')}}">Rachel Huang</a>
         </div>
         <div id="description">
             Software Engineer @ Black Cape, Inc.
@@ -275,6 +275,10 @@
         viewport.addEventListener('touchcancel', endDrag);
     })();
 </script>
+
+<div class="footer-link" id="select-projects">
+    <a href="{{url_for('projects')}}">Project Highlights</a>
+</div>
 
 <footer>
     <div class="footer-link">
