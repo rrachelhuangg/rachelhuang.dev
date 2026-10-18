@@ -6,9 +6,9 @@ app = Flask(__name__)
 def home():
     return render_template('homepage.html', active_tab='home')
 
-# @app.route('/books')
-# def books():
-#     return render_template('books.html', active_tab='books')
+@app.route('/books')
+def books():
+    return render_template('books.html', active_tab='books')
 
 @app.route('/projects')
 def projects():
