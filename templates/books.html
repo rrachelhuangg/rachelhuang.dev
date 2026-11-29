@@ -3,7 +3,7 @@
 <head>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/x-icon" href="{{url_for('static', filename='favicon.ico')}}">
-    <link rel="stylesheet" href="../static/styles.css">
+    <link rel="stylesheet" href="{{url_for('static', filename='styles.css')}}">
     <title>Rachel Huang</title>
     <script defer src="/_vercel/insights/script.js"></script>
 </head>
@@ -24,24 +24,29 @@
     </div>
 </div>
 <div id="main-content">
-    <div id="links">
-        <a href="{{url_for('home')}}" class="{%if active_tab=='home'%}active{%endif%}">About</a>
-        <a href="{{url_for('projects')}}" class="{%if active_tab=='projects'%}active{%endif%}">Projects</a>
-        <a href="{{url_for('books')}}" class="{%if active_tab=='books'%}active{%endif%}">Reading List</a>
-    </div>
-</div>
-<div id="main-content">
     <div>
-        2026 Reading List
+        2026 Reading List (Books)
         <ul>
-            <li>The Secret History*</li>
-            <li>The Book of Records*</li>
+            <li>What I Talk About When I Talk About Running</li>
+            <li>If We Were Villains</li>
+            <li>The Memory Police</li>
+            <li>The Secret History</li>
+            <li>Lieutenant Nun: The True Story of a Cross-Dressing, Transatlantic Adventurer Who Escaped From a Spanish Convent in 1599 and Lived as a Man</li>
             <li>Katabasis</li>
             <li>Babel</li>
         </ul>
     </div>
     <div>
-        2025 Reading List (26)
+        2026 Reading List (Papers)
+        <ul>
+            <!-- <li>The Secret History*</li>
+            <li>The Book of Records*</li>
+            <li>Katabasis</li>
+            <li>Babel</li> -->
+        </ul>
+    </div>
+    <div>
+        2025 Reading List (Books, 26)
         <ul>
             <li>Dreams From My Father</li>
             <li>Call Me By Your Name</li>
@@ -72,7 +77,20 @@
     </div>
 </div>
 
+<div class="footer-link" id="select-projects">
+    <a href="{{url_for('home')}}">Home</a>
+    <span class="footer-link-divider">&middot;</span>
+    <a href="{{url_for('projects')}}">Project Highlights</a>
+</div>
+
 <footer>
+    <div class="footer-link">
+        <!-- <a href="https://logger-ashen-two.vercel.app/" target="_blank" rel="noopener noreferrer">Logger</a>
+        <span class="footer-link-divider">&middot;</span>
+        <a href="https://digitalbookshelf-mocha.vercel.app/" target="_blank" rel="noopener noreferrer">Bookshelf</a> -->
+        <span class="footer-link-divider">&middot;</span>
+        <a href="https://weblog-steel.vercel.app/" target="_blank" rel="noopener noreferrer">Thoughts</a>
+    </div>
     <div id="footer-content">
         Built with Flask and Vercel.
     </div>
